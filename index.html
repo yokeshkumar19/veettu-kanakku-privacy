@@ -46,8 +46,9 @@
   <h2>5. Data Sharing</h2>
   <p>We do not operate our own server to collect or sell your financial records. Third-party services used by the app, such as speech recognition and Google AdMob advertising services, may process information according to their own privacy policies.</p>
 
-  <h2>6. Data Retention and Deletion</h2>
-  <p>Your locally stored financial information remains on your device until you delete it using <strong>Settings → Clear all records to start completely fresh</strong> or remove the app and its backup data. Using the Clear All Data option permanently deletes all local records immediately and clears the app's native backup snapshot so cleared records are not restored once Android's system backup syncs. Please export any CSV or JSON backup you want to keep before clearing your data.</p>
+  <h2>6. Data Retention and Clear All Data</h2>
+  <p>Your locally stored financial information remains on your device until you clear it or uninstall the app. Selecting <strong>Settings → Clear all records to start completely fresh</strong> immediately deletes all local financial records inside the app and updates the app's local native backup snapshot to an empty cleared state.</p>
+  <p>However, <strong>Android Auto Backup uploads changes asynchronously</strong> according to the Android system schedule and is not immediate. If you uninstall the app before Android synchronizes the cleared snapshot to Google's backup service, an older backup that was previously uploaded to your Google account may still be restored upon reinstallation. To remove previously uploaded Google backups immediately, manage or delete the app backup in your Android device's <strong>Settings → Google → Backup</strong> before uninstalling. Please export any CSV or JSON backup you want to keep before clearing your data.</p>
 
   <h2>7. Permissions</h2>
   <p>The app may request microphone permission (<code>RECORD_AUDIO</code>) for voice entry and notification permission (<code>POST_NOTIFICATIONS</code>) for the quick-add notification bar and budget limit alerts (80% and 100%). You can manage or revoke permissions at any time through Android device settings.</p>
